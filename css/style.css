@@ -1,0 +1,1065 @@
+/* =========================================================
+   GENERAL / BODY
+   HTML STRUCTURE:
+   <body>
+   ========================================================= */
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f8f9fa;
+}
+
+
+/* =========================================================
+   NAVBAR
+   HTML STRUCTURE:
+   <nav class="navbar ...">
+       <a class="navbar-brand">RGBANS TRADING</a>
+   </nav>
+   ========================================================= */
+
+.navbar-brand {
+    font-size: 40px;
+}
+
+
+/* =========================================================
+   HERO SECTION - GENERAL
+   HTML STRUCTURE:
+   <section class="hero">
+       ...
+   </section>
+   ========================================================= */
+
+.hero {
+    padding: 80px 0;
+    background: #f8f9fa;
+}
+
+.hero h1 {
+    font-size: 55px;
+}
+
+.hero img {
+    border-radius: 15px;
+}
+
+
+/* =========================================================
+   GENERAL PRODUCT / CONTENT CARDS
+   HTML STRUCTURE:
+   <div class="card">
+       <img>
+       <div class="card-body">...</div>
+   </div>
+   ========================================================= */
+
+.card {
+    transition: .3s;
+    border: none;
+}
+
+.card:hover {
+    transform: translateY(-10px);
+}
+
+.card img {
+    height: 250px;
+    object-fit: cover;
+}
+
+.card-title {
+    font-weight: bold;
+    color: #003399;
+}
+
+
+/* =========================================================
+   ABOUT SECTION
+   HTML STRUCTURE:
+   <section id="about">
+       <img>
+       ...
+   </section>
+   ========================================================= */
+
+#about img {
+    border-radius: 15px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.15);
+}
+
+#about {
+    padding-top: 90px;
+    padding-bottom: 90px;
+}
+
+
+/* =========================================================
+   COMPANY STATS
+   HTML STRUCTURE:
+   <section class="stats">
+       <h1 class="counter">0</h1>
+       <p>Products</p>
+   </section>
+   ========================================================= */
+
+.stats {
+    background: #003399;
+}
+
+.stats h1 {
+    font-size: 60px;
+    font-weight: bold;
+}
+
+.stats p {
+    font-size: 22px;
+    margin-top: 10px;
+}
+
+
+/* ================= FEATURED BRANDS ================= */
+
+.brand-logo {
+    width: 170px;
+    height: 100px;
+
+    object-fit: contain;
+
+    /* FULL COLOR */
+    filter: none;
+    opacity: 1;
+
+    transition: .3s;
+}
+
+/* HOVER */
+
+.brand-logo:hover {
+    transform: scale(1.08);
+}
+/* BRAND CONTAINER */
+
+.brand-logo-box {
+    height: 120px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+}
+
+
+/* =========================================================
+   TOP HEADER
+   ========================================================= */
+
+.top-header {
+    background: #002244;
+    color: white;
+    padding: 10px 0;
+    font-size: 12px;
+}
+
+.top-header .row {
+    align-items: center;
+}
+
+/* LEFT SIDE */
+.top-header .col-md-6:first-child {
+    text-align: left;
+    padding-left: 20px;
+}
+
+/* RIGHT SIDE */
+.top-header .col-md-6:last-child {
+    text-align: left;
+    padding-left: 60px;
+}
+
+/* Each line */
+.top-header .address,
+.top-header .email {
+    display: block;
+    line-height: 1.5;
+}
+
+/* Email spacing */
+.top-header .email {
+    margin-top: 3px;
+}
+
+
+/* =========================================================
+   MOBILE
+   ========================================================= */
+
+@media(max-width:768px) {
+
+    .top-header {
+        text-align: center;
+    }
+
+    .top-header .col-md-6:first-child,
+    .top-header .col-md-6:last-child {
+        text-align: center;
+        padding-left: 0;
+    }
+
+}
+
+
+/* =====================================================
+   HERO BANNER
+   Wide Landscape Banners
+   ===================================================== */
+
+.hero-img {
+    width: 100%;
+    height: auto;
+    aspect-ratio: 4 / 1;
+    object-fit: cover;
+    display: block;
+    filter: brightness(70%);
+}
+
+/* Caption */
+
+.carousel-caption {
+    bottom: 20%;
+    text-shadow: 2px 2px 8px rgba(0,0,0,.7);
+}
+
+.carousel-caption h1 {
+    font-size: 60px;
+    font-weight: bold;
+}
+
+.carousel-caption p {
+    font-size: 22px;
+    margin-bottom: 25px;
+    color: white
+}
+
+.carousel-caption .btn {
+    padding: 12px 30px;
+    font-weight: bold;
+}
+
+/* =====================================================
+   MOBILE
+   ===================================================== */
+
+@media (max-width: 768px) {
+
+    .hero-img {
+        aspect-ratio: 4 / 1;
+        height: auto;
+        object-fit: cover;
+    }
+
+    .carousel-caption {
+        bottom: 15%;
+    }
+
+    .carousel-caption h1 {
+        font-size: 28px;
+    }
+
+    .carousel-caption p {
+        font-size: 14px;
+        margin-bottom: 10px;
+    }
+
+    .carousel-caption .btn {
+        padding: 8px 18px;
+        font-size: 14px;
+    }
+
+}
+
+
+/* =========================================================
+   SERVICES
+   HTML STRUCTURE:
+   <section id="services">
+       <div class="service-card">
+           <h1>🧪</h1>
+           <h4>Laboratory Equipment</h4>
+           <p>...</p>
+       </div>
+   </section>
+   ========================================================= */
+
+.service-card {
+    border: none;
+    border-radius: 15px;
+    transition: .4s;
+    padding: 30px;
+}
+
+.service-card:hover {
+    background: #0d6efd;
+    color: white;
+    transform: translateY(-10px);
+    box-shadow: 0 20px 40px rgba(0,0,0,.2);
+}
+
+.service-card h1 {
+    font-size: 55px;
+    margin-bottom: 20px;
+}
+
+.service-card h4 {
+    font-weight: bold;
+    margin-bottom: 15px;
+}
+
+
+/* ================= PRODUCT CATEGORIES ================= */
+
+.selectable-category {
+    padding: 30px;
+    border-radius: 15px;
+    background: white;
+    transition: .3s;
+    cursor: pointer;
+    border: 2px solid transparent;
+}
+
+/* ICON - DEFAULT */
+.selectable-category h1 {
+    opacity: 0.35;
+    transition: .3s;
+}
+
+/* TITLE */
+.selectable-category h3 {
+    transition: .3s;
+}
+
+/* HOVER */
+.selectable-category:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0,0,0,.15);
+}
+
+/* ACTIVE / CLICKED */
+.selectable-category.active {
+    border-color: #0d6efd;
+    box-shadow: 0 15px 35px rgba(13,110,253,.25);
+}
+
+/* ACTIVE ICON */
+.selectable-category.active h1 {
+    opacity: 1;
+    transform: scale(1.15);
+}
+
+/* ACTIVE TITLE */
+.selectable-category.active h3 {
+    color: #0d6efd;
+}
+
+/* =========================================================
+   CLICKABLE / SELECTABLE PRODUCT CATEGORIES
+   HTML STRUCTURE:
+   <div class="selectable-category">
+       <h3>...</h3>
+       <p>...</p>
+   </div>
+   ========================================================= */
+
+.selectable-category {
+    padding: 30px;
+    border-radius: 15px;
+    background: white;
+    transition: .3s;
+    cursor: pointer;
+    border: 2px solid transparent;
+}
+
+
+/* Hover */
+.selectable-category:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 25px rgba(0,0,0,.12);
+}
+
+
+/* =========================================================
+   ACTIVE CATEGORY
+   HTML:
+   <div class="selectable-category active">
+   ========================================================= */
+
+.selectable-category.active {
+    background: #0d6efd;
+    color: white;
+    border-color: #0d6efd;
+    box-shadow: 0 15px 35px rgba(13,110,253,.35);
+}
+
+.selectable-category.active h3,
+.selectable-category.active p {
+    color: white;
+}
+/* ================= NAVBAR BRAND LOGO ================= */
+
+.navbar-brand {
+    padding: 0;
+    margin: 0;
+    display: flex;
+    align-items: center;
+}
+
+.navbar-brand img {
+    height: 65px;
+    width: auto;
+    object-fit: contain;
+    display: block;
+}
+
+/* ================= MOBILE NAVBAR LOGO ================= */
+
+@media (max-width: 1000px) {
+
+    .navbar-brand img {
+        height: 50px;
+    }
+
+}
+
+
+/* RGBANS */
+.navbar-brand::before {
+    content: "RGBANS";
+    position: absolute;
+    left: 0;
+    top: -5px;
+
+    font-family: Arial, sans-serif;
+    font-size: 38px;
+    font-weight: 900;
+    letter-spacing: 1px;
+
+    /* Blue → Red */
+    background: linear-gradient(
+        90deg,
+       
+        #003399 35%,
+       
+        #cc0000 5%
+    );
+
+    background-clip: text;
+-webkit-background-clip: text;
+-webkit-text-fill-color: transparent;
+
+    /* 3D effect */
+    text-shadow:
+        2px 2px 0 rgba(0,0,0,.35),
+        4px 4px 6px rgba(0,0,0,.25);
+}
+/* ================= NAVBAR BRAND ================= */
+
+.navbar-brand {
+    font-family: Arial, sans-serif;
+    font-size: 28px;
+    font-weight: 900;
+    color: white !important;
+    text-decoration: none;
+    position: relative;
+    display: inline-block;
+}
+
+
+
+
+
+/* =====================================================
+   MOBILE
+   ===================================================== */
+
+@media (max-width: 768px) {
+
+    .navbar-brand {
+        width: 220px;
+        height: 60px;
+        background-size: 100% 2px;
+        background-position: 0 55px;
+    }
+
+    .navbar-brand::before {
+        font-size: 29px;
+        top: -3px;
+    }
+
+    .navbar-brand::after {
+        font-size: 17px;
+        letter-spacing: 5px;
+        top: 29px;
+    }
+
+}
+/* ================= FOOTER CONTACT ADDRESS ================= */
+
+.footer-contact .address {
+    display: flex;
+    align-items: flex-start;
+    gap: 10px;
+}
+
+.footer-contact .address-text {
+    text-align: center;
+    line-height: 1.5;
+}
+
+/* Para pantay ang bawat line */
+.footer-contact .address-text span {
+    display: block;
+}
+/* =====================================================
+   PRODUCTS PAGE
+   Product Card Design
+   ===================================================== */
+
+.product-card {
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+    background: white;
+    transition: all 0.35s ease;
+}
+
+/* Hover effect */
+.product-card:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 15px 35px rgba(0, 0, 0, 0.18) !important;
+}
+
+/* Product image */
+.product-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: contain;
+    padding: 20px;
+    background: #ffffff;
+    transition: transform 0.4s ease;
+}
+
+/* Zoom image kapag hover */
+.product-card:hover img {
+    transform: scale(1.06);
+}
+
+/* Product body */
+.product-card .card-body {
+    padding: 25px;
+}
+
+/* Product name */
+.product-card h5 {
+    color: #003399;
+    font-size: 21px;
+    margin-bottom: 12px;
+}
+
+/* Description */
+.product-card p {
+    color: #666;
+    line-height: 1.6;
+    min-height: 75px;
+}
+
+/* Price */
+.product-card h4 {
+    font-size: 24px;
+    font-weight: bold;
+    margin-top: 15px;
+}
+
+/* View Details button */
+.product-card .btn {
+    border-radius: 8px;
+    padding: 11px;
+    font-weight: bold;
+    transition: all 0.3s ease;
+}
+
+.product-card .btn:hover {
+    transform: scale(1.02);
+}
+
+/* =====================================================
+   PRODUCTS PAGE TITLE
+   ===================================================== */
+
+section h1.text-primary {
+    font-size: 42px;
+}
+
+section > .container > p.text-muted {
+    font-size: 18px;
+}
+
+/* =====================================================
+   MOBILE
+   ===================================================== */
+
+@media (max-width: 768px) {
+
+    .product-card img {
+        height: 230px;
+    }
+
+    section h1.text-primary {
+        font-size: 32px;
+    }
+
+    .product-card .card-body {
+        padding: 20px;
+    }
+
+}
+/* =====================================================
+   PRODUCT DETAILS PAGE
+   ===================================================== */
+
+.product-details {
+    background: #f8f9fa;
+}
+
+/* Product image container */
+.product-details-image {
+    background: white;
+    border-radius: 15px;
+    padding: 30px;
+    box-shadow: 0 10px 30px rgba(0,0,0,.12);
+}
+
+/* Main product image */
+.product-details-image img {
+    width: 100%;
+    height: 500px;
+    object-fit: contain;
+    transition: .4s ease;
+}
+
+.product-details-image img:hover {
+    transform: scale(1.04);
+}
+
+/* Product title */
+.product-details-info h1 {
+    color: #003399;
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+/* Request quotation */
+.product-details-info h2 {
+    font-size: 27px;
+    font-weight: bold;
+}
+
+/* Horizontal line */
+.product-details-info hr {
+    margin: 25px 0;
+}
+
+/* Specifications title */
+.product-details-info h4 {
+    color: #003399;
+    font-weight: bold;
+    margin-top: 20px;
+}
+
+/* Specification table */
+.product-details-info .table {
+    background: white;
+    border-radius: 10px;
+    overflow: hidden;
+    margin-top: 15px;
+}
+
+.product-details-info .table th {
+    background: #003399;
+    color: white;
+    width: 35%;
+}
+
+.product-details-info .table td {
+    background: white;
+}
+
+/* Features */
+.product-details-info ul {
+    padding-left: 25px;
+}
+
+.product-details-info li {
+    margin-bottom: 8px;
+}
+
+/* Buttons */
+.product-details-info .btn {
+    font-weight: bold;
+    border-radius: 8px;
+    padding: 12px 22px;
+    margin-right: 8px;
+    margin-bottom: 8px;
+    transition: .3s;
+}
+
+.product-details-info .btn:hover {
+    transform: translateY(-3px);
+}
+
+/* =====================================================
+   RELATED PRODUCTS
+   ===================================================== */
+
+.related-products {
+    background: #f8f9fa;
+}
+
+.related-products h2 {
+    color: #003399;
+    font-weight: bold;
+}
+
+.related-products .product-card {
+    overflow: hidden;
+}
+
+/* =====================================================
+   MOBILE
+   ===================================================== */
+
+@media (max-width: 768px) {
+
+    .product-details-image img {
+        height: 300px;
+    }
+
+    .product-details-info h1 {
+        font-size: 30px;
+        margin-top: 30px;
+    }
+
+    .product-details-info h2 {
+        font-size: 22px;
+    }
+
+}
+/* ================= PRODUCT IMAGES ================= */
+
+.product-card img {
+    width: 100%;
+    height: 280px;
+    object-fit: contain;
+    padding: 20px;
+    background: white;
+}
+
+/* Product card hover effect */
+
+.product-card {
+    transition: 0.3s;
+    border: none;
+    border-radius: 15px;
+    overflow: hidden;
+}
+
+.product-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0,0,0,.15) !important;
+}
+/* ================= VALUABLE CLIENTS ================= */
+
+.client-card {
+    height: 150px;
+    background: white;
+    border-radius: 15px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    padding: 20px;
+
+    box-shadow: 0 8px 25px rgba(0,0,0,.08);
+
+    transition: .3s;
+}
+
+.client-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 15px 35px rgba(0,0,0,.15);
+}
+
+.client-card img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+/* ================= CONTACT CTA ================= */
+
+.contact-cta {
+    background: #c7c7c7;
+    padding: 80px 0;
+}
+
+.contact-cta h2 {
+    color: #003399;
+    font-size: 38px;
+    font-weight: bold;
+}
+
+.contact-cta p {
+    max-width: 750px;
+    margin: 15px auto;
+    color: #e6e6e6;
+}
+
+.contact-cta .btn {
+    padding: 12px 28px;
+    font-weight: bold;
+}
+/* ================= RGBANS NAVBAR LOGO ================= */
+
+.rgbans-logo {
+    position: relative;
+    display: inline-flex;
+    flex-direction: column;
+    align-items: flex-start;
+    text-decoration: none;
+    line-height: 0.85;
+    padding: 0;
+}
+
+/* RGBANS */
+.rgbans-main {
+    font-family: Arial, sans-serif;
+    font-size: 38px;
+    font-weight: 900;
+    letter-spacing: -2px;
+
+    background: linear-gradient(
+        90deg,
+        #0033cc 35%,
+        #cc0000 5%
+    );
+
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    text-shadow:
+        2px 2px 0 rgba(0,0,0,.35),
+        4px 4px 6px rgba(0,0,0,.25);
+}
+
+/* TRADING */
+.rgbans-sub {
+    font-family: Arial, sans-serif;
+    font-size: 20px;
+    font-weight: 900;
+    letter-spacing: 8px;
+
+    color: #111;
+
+    margin-left: 2px;
+    margin-top: 3px;
+
+    text-shadow:
+        2px 2px 0 rgba(0,0,0,.3),
+        3px 3px 5px rgba(0,0,0,.2);
+}
+
+/* Prevent old pseudo-element from appearing */
+.navbar-brand::before,
+.navbar-brand::after {
+    content: none !important;
+}
+
+/* Mobile */
+@media (max-width: 768px) {
+
+    .rgbans-main {
+        font-size: 30px;
+    }
+
+    .rgbans-sub {
+        font-size: 16px;
+        letter-spacing: 6px;
+    }
+
+}
+/* ================= MINIMAL SOFT COLOR THEME ================= */
+
+body {
+    background-color: #eef2f6 !important;
+    color: #1f2937;
+}
+
+/* Sections */
+section {
+    background-color: transparent;
+}
+
+/* White backgrounds */
+.bg-light {
+    background-color: #eef2f6 !important;
+}
+
+/* Cards */
+.card,
+.category-card {
+    background-color: #d2d1d1 !important;
+    border: 1px solid #b3b3b5;
+    box-shadow: 0 6px 18px rgba(30, 60, 90, 0.08);
+}
+
+/* Headings */
+h1,
+h2,
+h3 {
+    color: #1677ff;
+}
+
+/* Normal text */
+p {
+    color: #475569;
+}
+
+/* Navbar */
+.navbar.bg-primary {
+    background-color: #1677ff !important;
+}
+
+/* Buttons */
+.btn-primary {
+    background-color: #1677ff !important;
+    border-color: #1677ff !important;
+}
+
+.btn-primary:hover {
+    background-color: #0f63d6 !important;
+    border-color: #0f63d6 !important;
+}
+
+/* Product/category hover */
+.category-card:hover,
+.product-card:hover {
+    box-shadow: 0 12px 28px rgba(22, 119, 255, 0.12);
+    transform: translateY(-5px);
+}
+
+/* Inputs */
+.form-control {
+    background-color: #f8fafc;
+    border: 1px solid #dbe3ec;
+}
+
+.form-control:focus {
+    background-color: #ffffff;
+    border-color: #1677ff;
+    box-shadow: 0 0 0 0.15rem rgba(22, 119, 255, 0.12);
+}
+
+/* Tables */
+.table {
+    background-color: #f8fafc;
+}
+
+/* Footer */
+footer.bg-dark {
+    background-color: #1e293b !important;
+}
+/* ================= RGBANS NAVBAR LOGO ================= */
+
+.navbar .rgbans-logo {
+    position: relative;
+    display: inline-flex !important;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    text-decoration: none;
+    line-height: 0.85;
+    padding: 0 !important;
+    margin: 0;
+}
+
+/* RGBANS */
+.navbar .rgbans-main {
+    display: block !important;
+    font-family: Arial, sans-serif;
+    font-size: 38px;
+    font-weight: 900;
+    letter-spacing: -2px;
+
+    background: linear-gradient(
+        90deg,
+        #0033cc 35%,
+        #cc0000 5%
+    );
+
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+
+    text-shadow:
+        2px 2px 0 rgba(0,0,0,.30),
+        3px 3px 5px rgba(0,0,0,.20);
+}
+
+/* TRADING */
+.navbar .rgbans-sub {
+    display: block !important;
+    font-family: Arial, sans-serif;
+    font-size: 19px;
+    font-weight: 900;
+    letter-spacing: 8px;
+    color: #111 !important;
+
+    margin-left: 2px;
+    margin-top: 4px;
+
+    text-shadow:
+        2px 2px 0 rgba(0,0,0,.25);
+}
+
+/* ================= VIDEO BACKGROUND ================= */
+
+#bg-video {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    z-index: -2;
+}
+
+/* DARK MINIMAL OVERLAY */
+.video-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: rgba(5, 20, 40, 0.72);
+    z-index: -1;
+    pointer-events: none;
+}
+
+/* CONTENT ABOVE VIDEO */
+body {
+    position: relative;
+    background: transparent;
+    
+}
+.mb-3{
+    text:white;
+
+}
